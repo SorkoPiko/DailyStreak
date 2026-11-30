@@ -15,7 +15,7 @@ std::vector<std::array<int, 2>> Streak::doubleDailies = {
 
 int Streak::calculate(const GJTimedLevelType& type) {
     const auto glm = GameLevelManager::sharedState();
-    auto rawData = CCDictionaryExt<gd::string, GJGameLevel*>(glm->m_dailyLevels);
+    auto rawData = CCDictionaryExt<std::string, GJGameLevel*>(glm->m_dailyLevels);
     std::vector<GJGameLevel*> levels;
 
     for (auto [key, level] : rawData) {
